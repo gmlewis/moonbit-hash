@@ -1,9 +1,9 @@
 name = "gmlewis/hash"
 
-version = "0.21.4"
+version = "0.21.5"
 
 import {
-  "gmlewis/io@0.23.22",
+  "gmlewis/io@0.23.23",
 }
 
 readme = "README.md"
